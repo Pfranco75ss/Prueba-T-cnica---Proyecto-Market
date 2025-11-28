@@ -1,0 +1,6 @@
+@WebAPIMarket_HostAddress = http://localhost:5216
+
+GET {{WebAPIMarket_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

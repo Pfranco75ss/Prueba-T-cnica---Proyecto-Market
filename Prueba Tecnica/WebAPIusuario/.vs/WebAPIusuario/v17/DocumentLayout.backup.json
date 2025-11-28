@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|h:\\tecnologia\\ejercicios de programaci\u00F3n\\practicas de programaci\u00F3n\\c#\\webapiusuario\\webapiusuario\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|solutionrelative:webapiusuario\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|h:\\tecnologia\\ejercicios de programaci\u00F3n\\practicas de programaci\u00F3n\\c#\\webapiusuario\\webapiusuario\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|solutionrelative:webapiusuario\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|h:\\tecnologia\\ejercicios de programaci\u00F3n\\practicas de programaci\u00F3n\\c#\\webapiusuario\\webapiusuario\\models\\dbusuariocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|solutionrelative:webapiusuario\\models\\dbusuariocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|h:\\tecnologia\\ejercicios de programaci\u00F3n\\practicas de programaci\u00F3n\\c#\\webapiusuario\\webapiusuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D91B0377-B5B6-4414-B74D-5E52E48B123A}|WebAPIusuario\\WebAPIusuario.csproj|solutionrelative:webapiusuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebAPIusuario\\Models\\Usuario.cs",
+              "ToolTip": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Models\\Usuario.cs",
+              "RelativeToolTip": "WebAPIusuario\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:55:48.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPIusuario\\Program.cs",
+              "ToolTip": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Program.cs",
+              "RelativeToolTip": "WebAPIusuario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:56:06.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbUsuarioContext.cs",
+              "DocumentMoniker": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Models\\DbUsuarioContext.cs",
+              "RelativeDocumentMoniker": "WebAPIusuario\\Models\\DbUsuarioContext.cs",
+              "ToolTip": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Models\\DbUsuarioContext.cs",
+              "RelativeToolTip": "WebAPIusuario\\Models\\DbUsuarioContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:55:52.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "WebAPIusuario\\Controllers\\UsuarioController.cs",
+              "ToolTip": "H:\\Tecnologia\\Ejercicios de programaci\u00F3n\\Practicas de programaci\u00F3n\\C#\\WebAPIusuario\\WebAPIusuario\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "WebAPIusuario\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T01:14:30.068Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
